@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100609">
+  <meta name="description" content="A little New Year surprise for Halimo.">
+  <title>For Halimo ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div id="hearts-container" aria-hidden="true"></div>
+
+  <!-- SECRET CODE SCREEN: change the code in script.js -->
+  <section id="gate" class="gate">
+    <div class="gate-card">
+      <div class="gate-heart">♥</div>
+      <p class="eyebrow">A PRIVATE LITTLE SURPRISE</p>
+      <h1>For <span>Halimo</span></h1>
+      <p class="gate-copy">Someone has made something special for you.<br>Enter the secret code to open it.</p>
+      <form id="gateForm">
+        <input id="secretInput" type="password" placeholder="Enter secret code" autocomplete="off" aria-label="Secret code">
+        <button class="primary-btn" type="submit">Unlock my surprise ❤️</button>
+      </form>
+      <p id="gateError" class="error" role="alert"></p>
+      <p class="tiny-note">A little surprise, made with care.</p>
+    </div>
+  </section>
+
+  <main id="site" class="site hidden">
+    <nav class="navbar">
+      <a class="brand" href="#home">H<span>♥</span></a>
+      <div class="nav-actions">
+        <button id="musicBtn" class="outline-btn" type="button">♫ Play music</button>
+      </div>
+    </nav>
+
+    <header id="home" class="hero">
+      <div class="hero-glow"></div>
+      <p class="eyebrow">A NEW YEAR • A MESSAGE FROM THE HEART</p>
+      <div class="heart-3d" aria-label="A rotating red heart">❤️</div>
+      <h1>For <span>Halimo</span></h1>
+      <p class="hero-copy">Even from far away, a warm thought can find its way to you.</p>
+      <a class="primary-btn link-btn" href="#surprise">Discover your surprise</a>
+      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
+    </header>
+
+    <section class="countdown-section section">
+      <p class="eyebrow">A FRESH CHAPTER BEGINS</p>
+      <h2>Counting down to <span>2027</span></h2>
+      <div id="countdown" class="countdown" aria-live="polite">
+        <div><strong id="days">--</strong><small>Days</small></div>
+        <div><strong id="hours">--</strong><small>Hours</small></div>
+        <div><strong id="minutes">--</strong><small>Minutes</small></div>
+        <div><strong id="seconds">--</strong><small>Seconds</small></div>
+      </div>
+      <button id="fireworksBtn" class="outline-btn" type="button">✦ Celebrate with fireworks</button>
+    </section>
+
+    <section id="surprise" class="section surprise-section">
+      <p class="eyebrow">SOMETHING JUST FOR YOU</p>
+      <h2>A little <span>surprise</span></h2>
+      <p class="section-copy">There is a letter waiting inside. Tap the envelope to open it.</p>
+
+      <button id="envelopeBtn" class="envelope-button" type="button" aria-expanded="false" aria-controls="letterPanel">
+        <span class="envelope" aria-hidden="true">
+          <span class="envelope-back"></span>
+          <span class="letter-peek">A letter for you</span>
+          <span class="envelope-flap"></span>
+          <span class="envelope-front"></span>
+          <span class="envelope-heart">♥</span>
+        </span>
+        <span id="envelopeHint" class="envelope-hint">Open your letter ❤️</span>
+      </button>
+
+      <article id="letterPanel" class="letter-card hidden">
+        <p class="eyebrow">A LETTER FROM MY HEART</p>
+        <h3>Dear Halimo,</h3>
+        <div id="typedLetter" class="letter-content" aria-live="polite"></div>
+        <p class="signature">With warmth, and feelings words can hardly hold…</p>
+        <button id="replayTyping" class="text-btn" type="button">Read the letter again ↻</button>
+      </article>
+    </section>
+
+    <section class="section gallery-section">
+      <p class="eyebrow">LITTLE MOMENTS</p>
+      <h2>A gallery of <span>smiles</span></h2>
+      <p class="section-copy"></p>
+      <div class="gallery">
+        <figure class="gallery-item">
+          <img src="assets/halimo-1.jpg" alt="A favourite photo of Halimo" onerror="this.src='https://placehold.co/700x900/310b1b/ffdce3?text=Add+halimo-1.jpg'">
+          <figcaption>A beautiful smile</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/halimo-2.jpg" alt="Another favourite photo of Halimo" onerror="this.src='https://placehold.co/700x900/310b1b/ffdce3?text=Add+halimo-2.jpg'">
+          <figcaption>A lovely moment</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/memory-3.jpg" alt="A special memory" onerror="this.src='https://placehold.co/700x900/310b1b/ffdce3?text=Add+memory-3.jpg'">
+          <figcaption>A moment to remember</figcaption>
+        </figure>
+      </div>
+      <p class="tiny-note">Only use photos she has shared with you or that you have permission to use.</p>
+    </section>
+
+    <section class="section voice-section">
+      <div class="voice-icon">♫</div>
+      <p class="eyebrow">A MESSAGE IN MY OWN VOICE</p>
+      <h2>Press play, <span>and listen</span></h2>
+      <p class="section-copy"><strong></strong></p>
+      <audio id="voiceMessage" controls preload="none">
+        <source src="assets/my-message.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+      <p class="tiny-note">This is my personal recording, not an automatically generated voice.</p>
+    </section>
+
+    <section class="section question-section">
+      <p class="eyebrow">ONE LITTLE QUESTION</p>
+      <h2>Did I make you <span>smile</span> this new year?</h2>
+      <p class="section-copy">No pressure at all. I just hope this little surprise brightens your day.</p>
+      <div class="answer-buttons">
+        <button id="yesBtn" class="primary-btn" type="button">Yes, you did! ❤️</button>
+        <button id="noBtn" class="outline-btn" type="button">Not today</button>
+      </div>
+      <p id="answerMessage" class="answer-message" aria-live="polite"></p>
+    </section>
+
+    <footer>
+      <div class="footer-heart">♥</div>
+      <p>Made with care by Babu</p>
+      <small>HAPPY NEW YEAR 2027</small>
+    </footer>
+  </main>
+
+  <!-- Optional background music. Add your own licensed/permissioned track as assets/music.mp3 -->
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
